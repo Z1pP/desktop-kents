@@ -1,0 +1,24 @@
+[package]
+name = "desktop-kents-tests"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+description = "Cross-crate acceptance tests for Desktop Kents (engine + UI + storage + plugins + renderer geometry + app runtime)."
+
+[dependencies]
+desktop-kents-core.workspace = true
+desktop-kents-characters.workspace = true
+desktop-kents-engine.workspace = true
+desktop-kents-renderer.workspace = true
+desktop-kents-platform.workspace = true
+desktop-kents-plugins.workspace = true
+desktop-kents-storage.workspace = true
+desktop-kents-ui.workspace = true
+desktop-kents-app = { path = "../app/desktop-kents-app" }
+
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile = "3"

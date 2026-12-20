@@ -1,0 +1,571 @@
+{
+  "character": "kent",
+  "display_name": "Кент-алкаш",
+  "frame_width": 128,
+  "frame_height": 128,
+  "pixel_format": "RGBA8 (PNG, straight alpha, transparent background)",
+  "anchor": {
+    "x": 64,
+    "y": 124,
+    "description": "Точка привязки — центр между ступнями у нижнего края кадра; для сидящих/лежащих поз — та же точка на полу под персонажем."
+  },
+  "grid": {
+    "columns": 8,
+    "frame_width": 128,
+    "frame_height": 128,
+    "padding": 0
+  },
+  "animations": {
+    "idle": {
+      "category": "base",
+      "frames": [
+        "Character/idle/idle_001.png",
+        "Character/idle/idle_002.png",
+        "Character/idle/idle_003.png",
+        "Character/idle/idle_004.png",
+        "Character/idle/idle_005.png",
+        "Character/idle/idle_006.png",
+        "Character/idle/idle_007.png",
+        "Character/idle/idle_008.png"
+      ],
+      "frame_count": 8,
+      "fps": 4.0,
+      "loop": true,
+      "description": "Спокойное стояние: дыхание, покачивание, моргание.",
+      "atlas": {
+        "file": "Atlases/companion_idle.png",
+        "start": 0
+      }
+    },
+    "walk": {
+      "category": "base",
+      "frames": [
+        "Character/walk/walk_001.png",
+        "Character/walk/walk_002.png",
+        "Character/walk/walk_003.png",
+        "Character/walk/walk_004.png",
+        "Character/walk/walk_005.png",
+        "Character/walk/walk_006.png",
+        "Character/walk/walk_007.png",
+        "Character/walk/walk_008.png"
+      ],
+      "frame_count": 8,
+      "fps": 10.0,
+      "loop": true,
+      "description": "Ходьба на месте (двигает движок; влево — отражение по X).",
+      "atlas": {
+        "file": "Atlases/companion_walk.png",
+        "start": 0
+      }
+    },
+    "run": {
+      "category": "base",
+      "frames": [
+        "Character/run/run_001.png",
+        "Character/run/run_002.png",
+        "Character/run/run_003.png",
+        "Character/run/run_004.png",
+        "Character/run/run_005.png",
+        "Character/run/run_006.png",
+        "Character/run/run_007.png",
+        "Character/run/run_008.png"
+      ],
+      "frame_count": 8,
+      "fps": 12.0,
+      "loop": true,
+      "description": "Бег на месте: наклон вперёд, широкий шаг, активные руки.",
+      "atlas": {
+        "file": "Atlases/companion_run.png",
+        "start": 0
+      }
+    },
+    "sitting": {
+      "category": "base",
+      "frames": [
+        "Character/sitting/sitting_001.png",
+        "Character/sitting/sitting_002.png",
+        "Character/sitting/sitting_003.png",
+        "Character/sitting/sitting_004.png",
+        "Character/sitting/sitting_005.png",
+        "Character/sitting/sitting_006.png"
+      ],
+      "frame_count": 6,
+      "fps": 2.5,
+      "loop": true,
+      "description": "Сидение на полу: обхватил колени → опирается на руку → рука на подбородке."
+    },
+    "working": {
+      "category": "base",
+      "frames": [
+        "Character/working/working_001.png",
+        "Character/working/working_002.png",
+        "Character/working/working_003.png",
+        "Character/working/working_004.png",
+        "Character/working/working_005.png",
+        "Character/working/working_006.png"
+      ],
+      "frame_count": 6,
+      "fps": 3.6,
+      "loop": true,
+      "description": "Сидит с ноутбуком на коленях: печатает, читает экран, задумался, пауза."
+    },
+    "sleep": {
+      "category": "base",
+      "frames": [
+        "Character/sleep/sleep_001.png",
+        "Character/sleep/sleep_002.png",
+        "Character/sleep/sleep_003.png",
+        "Character/sleep/sleep_004.png",
+        "Character/sleep/sleep_005.png",
+        "Character/sleep/sleep_006.png"
+      ],
+      "frame_count": 6,
+      "fps": 2.2,
+      "loop": true,
+      "description": "Спит лёжа на боку: медленное дыхание, лёгкие повороты головы."
+    },
+    "emotion_neutral": {
+      "category": "emotion",
+      "frames": [
+        "Character/emotions/neutral.png"
+      ],
+      "frame_count": 1,
+      "fps": 1.0,
+      "loop": false,
+      "description": "Нейтральное выражение лица."
+    },
+    "emotion_joy": {
+      "category": "emotion",
+      "frames": [
+        "Character/emotions/joy.png"
+      ],
+      "frame_count": 1,
+      "fps": 1.0,
+      "loop": false,
+      "description": "Радость: зажмуренные глаза, широкая улыбка."
+    },
+    "emotion_smile_closed": {
+      "category": "emotion",
+      "frames": [
+        "Character/emotions/smile_closed.png"
+      ],
+      "frame_count": 1,
+      "fps": 1.0,
+      "loop": false,
+      "description": "Спокойная улыбка с закрытыми глазами."
+    },
+    "emotion_sad": {
+      "category": "emotion",
+      "frames": [
+        "Character/emotions/sad.png"
+      ],
+      "frame_count": 1,
+      "fps": 1.0,
+      "loop": false,
+      "description": "Грусть: брови домиком, уголки губ вниз."
+    },
+    "emotion_annoyed": {
+      "category": "emotion",
+      "frames": [
+        "Character/emotions/annoyed.png"
+      ],
+      "frame_count": 1,
+      "fps": 1.0,
+      "loop": false,
+      "description": "Недовольство: прищур, нахмуренные брови."
+    },
+    "emotion_surprised": {
+      "category": "emotion",
+      "frames": [
+        "Character/emotions/surprised.png"
+      ],
+      "frame_count": 1,
+      "fps": 1.0,
+      "loop": false,
+      "description": "Удивление: широко открытые глаза и рот."
+    },
+    "emotion_shy": {
+      "category": "emotion",
+      "frames": [
+        "Character/emotions/shy.png"
+      ],
+      "frame_count": 1,
+      "fps": 1.0,
+      "loop": false,
+      "description": "Смущение: румянец, взволнованные брови."
+    },
+    "emotion_sleepy": {
+      "category": "emotion",
+      "frames": [
+        "Character/emotions/sleepy.png"
+      ],
+      "frame_count": 1,
+      "fps": 1.0,
+      "loop": false,
+      "description": "Сонное выражение: полуприкрытые глаза."
+    },
+    "emotion_thoughtful": {
+      "category": "emotion",
+      "frames": [
+        "Character/emotions/thoughtful.png"
+      ],
+      "frame_count": 1,
+      "fps": 1.0,
+      "loop": false,
+      "description": "Задумчивость: одна бровь поднята."
+    },
+    "emotion_in_love": {
+      "category": "emotion",
+      "frames": [
+        "Character/emotions/in_love.png"
+      ],
+      "frame_count": 1,
+      "fps": 1.0,
+      "loop": false,
+      "description": "Влюблённость: глаза-сердечки и румянец."
+    },
+    "greet": {
+      "category": "action",
+      "frames": [
+        "Character/actions/greet/greet_001.png",
+        "Character/actions/greet/greet_002.png",
+        "Character/actions/greet/greet_003.png",
+        "Character/actions/greet/greet_004.png",
+        "Character/actions/greet/greet_005.png",
+        "Character/actions/greet/greet_006.png"
+      ],
+      "frame_count": 6,
+      "fps": 8.0,
+      "loop": true,
+      "description": "Машет рукой в приветствии.",
+      "atlas": {
+        "file": "Atlases/companion_actions.png",
+        "start": 0
+      }
+    },
+    "thumbs_up": {
+      "category": "action",
+      "frames": [
+        "Character/actions/thumbs_up/thumbs_up_001.png",
+        "Character/actions/thumbs_up/thumbs_up_002.png",
+        "Character/actions/thumbs_up/thumbs_up_003.png",
+        "Character/actions/thumbs_up/thumbs_up_004.png"
+      ],
+      "frame_count": 4,
+      "fps": 5.0,
+      "loop": true,
+      "description": "Показывает большой палец вверх.",
+      "atlas": {
+        "file": "Atlases/companion_actions.png",
+        "start": 6
+      }
+    },
+    "drink_tea": {
+      "category": "action",
+      "frames": [
+        "Character/actions/drink_tea/drink_tea_001.png",
+        "Character/actions/drink_tea/drink_tea_002.png",
+        "Character/actions/drink_tea/drink_tea_003.png",
+        "Character/actions/drink_tea/drink_tea_004.png",
+        "Character/actions/drink_tea/drink_tea_005.png",
+        "Character/actions/drink_tea/drink_tea_006.png"
+      ],
+      "frame_count": 6,
+      "fps": 5.0,
+      "loop": true,
+      "description": "Пьёт чай из кружки, поднимает кружку к губам.",
+      "atlas": {
+        "file": "Atlases/companion_actions.png",
+        "start": 10
+      }
+    },
+    "hold_phone": {
+      "category": "action",
+      "frames": [
+        "Character/actions/hold_phone/hold_phone_001.png",
+        "Character/actions/hold_phone/hold_phone_002.png",
+        "Character/actions/hold_phone/hold_phone_003.png",
+        "Character/actions/hold_phone/hold_phone_004.png"
+      ],
+      "frame_count": 4,
+      "fps": 4.0,
+      "loop": true,
+      "description": "Стоит и держит телефон перед собой.",
+      "atlas": {
+        "file": "Atlases/companion_actions.png",
+        "start": 16
+      }
+    },
+    "look_at_user": {
+      "category": "action",
+      "frames": [
+        "Character/actions/look_at_user/look_at_user_001.png",
+        "Character/actions/look_at_user/look_at_user_002.png",
+        "Character/actions/look_at_user/look_at_user_003.png",
+        "Character/actions/look_at_user/look_at_user_004.png"
+      ],
+      "frame_count": 4,
+      "fps": 4.0,
+      "loop": true,
+      "description": "Смотрит на пользователя, прикладывает руку к лицу.",
+      "atlas": {
+        "file": "Atlases/companion_actions.png",
+        "start": 20
+      }
+    },
+    "question": {
+      "category": "action",
+      "frames": [
+        "Character/actions/question/question_001.png",
+        "Character/actions/question/question_002.png",
+        "Character/actions/question/question_003.png",
+        "Character/actions/question/question_004.png"
+      ],
+      "frame_count": 4,
+      "fps": 5.0,
+      "loop": true,
+      "description": "Вопросительный жест: ладонь вверх и знак вопроса.",
+      "atlas": {
+        "file": "Atlases/companion_actions.png",
+        "start": 24
+      }
+    },
+    "cover_face": {
+      "category": "action",
+      "frames": [
+        "Character/actions/cover_face/cover_face_001.png",
+        "Character/actions/cover_face/cover_face_002.png",
+        "Character/actions/cover_face/cover_face_003.png",
+        "Character/actions/cover_face/cover_face_004.png"
+      ],
+      "frame_count": 4,
+      "fps": 5.0,
+      "loop": true,
+      "description": "Смущается и закрывает лицо руками, подглядывает.",
+      "atlas": {
+        "file": "Atlases/companion_actions.png",
+        "start": 28
+      }
+    },
+    "rejoice": {
+      "category": "action",
+      "frames": [
+        "Character/actions/rejoice/rejoice_001.png",
+        "Character/actions/rejoice/rejoice_002.png",
+        "Character/actions/rejoice/rejoice_003.png",
+        "Character/actions/rejoice/rejoice_004.png",
+        "Character/actions/rejoice/rejoice_005.png",
+        "Character/actions/rejoice/rejoice_006.png"
+      ],
+      "frame_count": 6,
+      "fps": 8.0,
+      "loop": true,
+      "description": "Радуется, подпрыгивает с поднятыми руками.",
+      "atlas": {
+        "file": "Atlases/companion_actions.png",
+        "start": 32
+      }
+    },
+    "shrug": {
+      "category": "action",
+      "frames": [
+        "Character/actions/shrug/shrug_001.png",
+        "Character/actions/shrug/shrug_002.png",
+        "Character/actions/shrug/shrug_003.png",
+        "Character/actions/shrug/shrug_004.png"
+      ],
+      "frame_count": 4,
+      "fps": 5.0,
+      "loop": true,
+      "description": "Пожимает плечами, разводит руками.",
+      "atlas": {
+        "file": "Atlases/companion_actions.png",
+        "start": 38
+      }
+    },
+    "sit_with_phone": {
+      "category": "action",
+      "frames": [
+        "Character/actions/sit_with_phone/sit_with_phone_001.png",
+        "Character/actions/sit_with_phone/sit_with_phone_002.png",
+        "Character/actions/sit_with_phone/sit_with_phone_003.png",
+        "Character/actions/sit_with_phone/sit_with_phone_004.png"
+      ],
+      "frame_count": 4,
+      "fps": 4.0,
+      "loop": true,
+      "description": "Сидит с телефоном в руках.",
+      "atlas": {
+        "file": "Atlases/companion_actions.png",
+        "start": 42
+      }
+    }
+  },
+  "objects": {
+    "laptop": {
+      "file": "Objects/laptop.png",
+      "width": 64,
+      "height": 48,
+      "description": "Ноутбук: экран с кодом, клавиатура, тачпад."
+    },
+    "smartphone": {
+      "file": "Objects/smartphone.png",
+      "width": 26,
+      "height": 44,
+      "description": "Смартфон: экран с сообщениями."
+    },
+    "cup": {
+      "file": "Objects/cup.png",
+      "width": 30,
+      "height": 28,
+      "description": "Кружка с чаем и ручкой."
+    }
+  },
+  "effects": {
+    "heart": {
+      "file": "Effects/heart.png",
+      "width": 24,
+      "height": 24,
+      "description": "Сердечко (симпатия, влюблённость)."
+    },
+    "music": {
+      "file": "Effects/music.png",
+      "width": 24,
+      "height": 28,
+      "description": "Нотки (музыка, веселье)."
+    },
+    "question": {
+      "file": "Effects/question.png",
+      "width": 22,
+      "height": 30,
+      "description": "Знак вопроса (непонимание, вопрос)."
+    },
+    "sleep_zzz": {
+      "file": "Effects/sleep_zzz.png",
+      "width": 42,
+      "height": 38,
+      "description": "Сонные «Z-z-z»."
+    },
+    "exclamation": {
+      "file": "Effects/exclamation.png",
+      "width": 14,
+      "height": 30,
+      "description": "Восклицательный знак (внимание, идея)."
+    },
+    "speech_bubble": {
+      "file": "Effects/speech_bubble.png",
+      "width": 48,
+      "height": 38,
+      "description": "Облачко речи с троеточием."
+    },
+    "anger": {
+      "file": "Effects/anger.png",
+      "width": 28,
+      "height": 28,
+      "description": "Значок злости (раздражение)."
+    }
+  },
+  "atlases": {
+    "companion_idle": {
+      "file": "Atlases/companion_idle.png",
+      "columns": 8,
+      "rows": 1,
+      "width": 1024,
+      "height": 128,
+      "clips": [
+        {
+          "name": "idle",
+          "start": 0,
+          "count": 8
+        }
+      ]
+    },
+    "companion_walk": {
+      "file": "Atlases/companion_walk.png",
+      "columns": 8,
+      "rows": 1,
+      "width": 1024,
+      "height": 128,
+      "clips": [
+        {
+          "name": "walk",
+          "start": 0,
+          "count": 8
+        }
+      ]
+    },
+    "companion_run": {
+      "file": "Atlases/companion_run.png",
+      "columns": 8,
+      "rows": 1,
+      "width": 1024,
+      "height": 128,
+      "clips": [
+        {
+          "name": "run",
+          "start": 0,
+          "count": 8
+        }
+      ]
+    },
+    "companion_actions": {
+      "file": "Atlases/companion_actions.png",
+      "columns": 8,
+      "rows": 6,
+      "width": 1024,
+      "height": 768,
+      "clips": [
+        {
+          "name": "greet",
+          "start": 0,
+          "count": 6
+        },
+        {
+          "name": "thumbs_up",
+          "start": 6,
+          "count": 4
+        },
+        {
+          "name": "drink_tea",
+          "start": 10,
+          "count": 6
+        },
+        {
+          "name": "hold_phone",
+          "start": 16,
+          "count": 4
+        },
+        {
+          "name": "look_at_user",
+          "start": 20,
+          "count": 4
+        },
+        {
+          "name": "question",
+          "start": 24,
+          "count": 4
+        },
+        {
+          "name": "cover_face",
+          "start": 28,
+          "count": 4
+        },
+        {
+          "name": "rejoice",
+          "start": 32,
+          "count": 6
+        },
+        {
+          "name": "shrug",
+          "start": 38,
+          "count": 4
+        },
+        {
+          "name": "sit_with_phone",
+          "start": 42,
+          "count": 4
+        }
+      ]
+    }
+  }
+}

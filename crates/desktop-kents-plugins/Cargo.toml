@@ -1,0 +1,20 @@
+[package]
+name = "desktop-kents-plugins"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Character pack loader: manifest validation, API version checks, asset validation, safe data-only packs."
+
+[dependencies]
+desktop-kents-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+image.workspace = true
+tracing.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+desktop-kents-characters = { path = "../desktop-kents-characters" }
+desktop-kents-storage = { path = "../desktop-kents-storage" }
+tempfile = "3"

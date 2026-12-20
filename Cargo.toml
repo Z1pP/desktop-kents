@@ -1,0 +1,79 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/desktop-kents-core",
+    "crates/desktop-kents-characters",
+    "crates/desktop-kents-engine",
+    "crates/desktop-kents-renderer",
+    "crates/desktop-kents-platform",
+    "crates/desktop-kents-plugins",
+    "crates/desktop-kents-storage",
+    "crates/desktop-kents-ui",
+    "app/desktop-kents-app",
+    "tests",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+license = "MIT OR Apache-2.0"
+authors = ["Desktop Kents Team"]
+
+[workspace.dependencies]
+bevy_ecs = { version = "0.20.1", default-features = false, features = ["std", "async_executor"] }
+winit = "0.30.12"
+wgpu = { version = "31.0.1", default-features = false, features = ["std", "dx12", "gles", "metal", "vulkan", "wgsl"] }
+raw-window-handle = "0.6.2"
+pollster = "1.0.3"
+bytemuck = { version = "1.25.2", features = ["derive"] }
+fontdue = "0.9.5"
+image = { version = "0.25.10", default-features = false, features = ["png"] }
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+thiserror = "2.0.21"
+anyhow = "1.0.105"
+rand = "0.10.5"
+tray-icon = "0.28.0"
+muda = "0.22.3"
+directories = "6.0.0"
+rodio = { version = "0.23.0", default-features = false, features = ["playback", "wav"] }
+
+windows-sys = { version = "0.101.0", features = [
+    "Win32_Foundation",
+    "Win32_UI_HiDpi",
+    "Win32_UI_WindowsAndMessaging",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Shell",
+    "Win32_UI_Accessibility",
+    "Win32_Graphics_Gdi",
+    "Win32_Graphics_Dwm",
+    "Win32_System_Registry",
+    "Win32_System_LibraryLoader",
+    "Win32_System_SystemInformation",
+    "Win32_System_Threading",
+    "Win32_System_Diagnostics_ToolHelp",
+] }
+
+desktop-kents-core = { path = "crates/desktop-kents-core" }
+desktop-kents-characters = { path = "crates/desktop-kents-characters" }
+desktop-kents-engine = { path = "crates/desktop-kents-engine" }
+desktop-kents-renderer = { path = "crates/desktop-kents-renderer" }
+desktop-kents-platform = { path = "crates/desktop-kents-platform" }
+desktop-kents-plugins = { path = "crates/desktop-kents-plugins" }
+desktop-kents-storage = { path = "crates/desktop-kents-storage" }
+desktop-kents-ui = { path = "crates/desktop-kents-ui" }
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+strip = true

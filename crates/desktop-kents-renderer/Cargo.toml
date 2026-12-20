@@ -1,0 +1,22 @@
+[package]
+name = "desktop-kents-renderer"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "wgpu sprite renderer: runtime atlas, pixel-art sprites, rectangles, bitmap-font text and speech bubbles."
+
+[dependencies]
+desktop-kents-core.workspace = true
+wgpu.workspace = true
+winit.workspace = true
+raw-window-handle.workspace = true
+pollster.workspace = true
+bytemuck.workspace = true
+fontdue.workspace = true
+image.workspace = true
+tracing.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+desktop-kents-characters = { path = "../desktop-kents-characters" }

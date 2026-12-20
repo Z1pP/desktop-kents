@@ -1,0 +1,13 @@
+[package]
+name = "desktop-kents-characters"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Built-in character packs (drunk-kent) registered through the common character API."
+
+[dependencies]
+desktop-kents-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true

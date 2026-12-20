@@ -1,0 +1,13 @@
+﻿/target
+**/*.rs.bk
+*.pdb
+.DS_Store
+Thumbs.db
+/data/
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+*.py[cod]
+.env
+.env.*

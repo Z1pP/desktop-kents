@@ -1,0 +1,16 @@
+[package]
+name = "desktop-kents-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "In-overlay pixel UI: character panel, context menus, settings window, timers. Renderer-agnostic draw commands."
+
+[dependencies]
+desktop-kents-core.workspace = true
+desktop-kents-engine.workspace = true
+bevy_ecs.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+desktop-kents-characters = { path = "../desktop-kents-characters" }

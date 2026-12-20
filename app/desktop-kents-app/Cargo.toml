@@ -1,0 +1,32 @@
+[package]
+name = "desktop-kents-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Desktop Kents executable: winit event loop, overlay, renderer, engine, storage, tray and UI wiring."
+
+[dependencies]
+desktop-kents-core.workspace = true
+desktop-kents-characters.workspace = true
+desktop-kents-engine.workspace = true
+desktop-kents-renderer.workspace = true
+desktop-kents-platform.workspace = true
+desktop-kents-plugins.workspace = true
+desktop-kents-storage.workspace = true
+desktop-kents-ui.workspace = true
+bevy_ecs.workspace = true
+winit.workspace = true
+image.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+anyhow.workspace = true
+directories.workspace = true
+rand.workspace = true
+rodio.workspace = true
+
+[dev-dependencies]
+rusqlite.workspace = true
+tempfile = "3"

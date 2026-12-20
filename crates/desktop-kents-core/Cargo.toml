@@ -1,0 +1,15 @@
+[package]
+name = "desktop-kents-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "OS-independent game model: characters, needs, behavior configuration, items, events, view model."
+
+[dependencies]
+bevy_ecs.workspace = true
+fontdue.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true

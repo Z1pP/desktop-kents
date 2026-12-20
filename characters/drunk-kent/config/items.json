@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "items": [
+    {
+      "id": "beer",
+      "name": "Пиво",
+      "category": "drink",
+      "sprite": "sprites/items/beer.png",
+      "size": [
+        10,
+        22
+      ],
+      "physics": {
+        "restitution": 0.25,
+        "friction": 500,
+        "mass": 0.9
+      },
+      "consumable": {
+        "effects": [
+          {
+            "need": "satiety",
+            "amount": 5
+          },
+          {
+            "need": "hydration",
+            "amount": 8
+          },
+          {
+            "need": "energy",
+            "amount": 2
+          },
+          {
+            "need": "alcohol",
+            "amount": 22
+          },
+          {
+            "need": "irritation",
+            "amount": -7
+          }
+        ],
+        "duration_secs": 2.6,
+        "animation": "drink_beer",
+        "waste_item": "empty_bottle_beer",
+        "waste_count": 1,
+        "is_alcoholic": true,
+        "thanks_phrase": "thanks_drink",
+        "sound": "gulp"
+      },
+      "tags": [
+        "alcohol"
+      ]
+    },
+    {
+      "id": "vodka",
+      "name": "Водка",
+      "category": "drink",
+      "sprite": "sprites/items/vodka.png",
+      "size": [
+        10,
+        22
+      ],
+      "physics": {
+        "restitution": 0.22,
+        "friction": 470,
+        "mass": 1.0
+      },
+      "consumable": {
+        "effects": [
+          {
+            "need": "satiety",
+            "amount": 1
+          },
+          {
+            "need": "hydration",
+            "amount": -5
+          },
+          {
+            "need": "energy",
+            "amount": -3
+          },
+          {
+            "need": "alcohol",
+            "amount": 42
+          },
+          {
+            "need": "irritation",
+            "amount": -14
+          }
+        ],
+        "duration_secs": 2.2,
+        "animation": "drink_vodka",
+        "waste_item": "empty_bottle_vodka",
+        "waste_count": 1,
+        "is_alcoholic": true,
+        "thanks_phrase": "thanks_vodka",
+        "sound": "gulp"
+      },
+      "tags": [
+        "alcohol",
+        "strong"
+      ]
+    },
+    {
+      "id": "cola",
+      "name": "Кола",
+      "category": "drink",
+      "sprite": "sprites/items/cola.png",
+      "size": [
+        10,
+        22
+      ],
+      "physics": {
+        "restitution": 0.35,
+        "friction": 560,
+        "mass": 0.6
+      },
+      "consumable": {
+        "effects": [
+          {
+            "need": "satiety",
+            "amount": 7
+          },
+          {
+            "need": "hydration",
+            "amount": 26
+          },
+          {
+            "need": "energy",
+            "amount": 16
+          },
+          {
+            "need": "alcohol",
+            "amount": -5
+          },
+          {
+            "need": "irritation",
+            "amount": -3
+          }
+        ],
+        "duration_secs": 2.4,
+        "animation": "drink_cola",
+        "waste_item": "empty_bottle_cola",
+        "waste_count": 1,
+        "is_alcoholic": false,
+        "thanks_phrase": "thanks_soda",
+        "sound": "gulp"
+      },
+      "tags": [
+        "soda"
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Вода",
+      "category": "drink",
+      "sprite": "sprites/items/water.png",
+      "size": [
+        10,
+        22
+      ],
+      "physics": {
+        "restitution": 0.35,
+        "friction": 560,
+        "mass": 0.6
+      },
+      "consumable": {
+        "effects": [
+          {
+            "need": "hydration",
+            "amount": 42
+          },
+          {
+            "need": "energy",
+            "amount": 3
+          },
+          {
+            "need": "alcohol",
+            "amount": -8
+          },
+          {
+            "need": "irritation",
+            "amount": -1
+          }
+        ],
+        "duration_secs": 2.0,
+        "animation": "drink_water",
+        "waste_item": "empty_bottle_water",
+        "waste_count": 1,
+        "is_alcoholic": false,
+        "thanks_phrase": "thanks_water",
+        "sound": "gulp"
+      },
+      "tags": [
+        "soft"
+      ]
+    },
+    {
+      "id": "empty_bottle_beer",
+      "name": "Пустая бутылка (пиво)",
+      "category": "trash",
+      "sprite": "sprites/items/empty_bottle_beer.png",
+      "size": [
+        10,
+        22
+      ],
+      "physics": {
+        "restitution": 0.34,
+        "friction": 460,
+        "mass": 0.8
+      },
+      "giveable": false,
+      "trashable": true,
+      "tags": [
+        "bottle",
+        "glass"
+      ]
+    },
+    {
+      "id": "empty_bottle_vodka",
+      "name": "Пустая бутылка (водка)",
+      "category": "trash",
+      "sprite": "sprites/items/empty_bottle_vodka.png",
+      "size": [
+        10,
+        22
+      ],
+      "physics": {
+        "restitution": 0.3,
+        "friction": 440,
+        "mass": 0.9
+      },
+      "giveable": false,
+      "trashable": true,
+      "tags": [
+        "bottle",
+        "glass"
+      ]
+    },
+    {
+      "id": "empty_bottle_cola",
+      "name": "Пустая бутылка (кола)",
+      "category": "trash",
+      "sprite": "sprites/items/empty_bottle_cola.png",
+      "size": [
+        10,
+        22
+      ],
+      "physics": {
+        "restitution": 0.4,
+        "friction": 560,
+        "mass": 0.5
+      },
+      "giveable": false,
+      "trashable": true,
+      "tags": [
+        "bottle",
+        "plastic"
+      ]
+    },
+    {
+      "id": "empty_bottle_water",
+      "name": "Пустая бутылка (вода)",
+      "category": "trash",
+      "sprite": "sprites/items/empty_bottle_water.png",
+      "size": [
+        10,
+        22
+      ],
+      "physics": {
+        "restitution": 0.4,
+        "friction": 560,
+        "mass": 0.5
+      },
+      "giveable": false,
+      "trashable": true,
+      "tags": [
+        "bottle",
+        "plastic"
+      ]
+    },
+    {
+      "id": "crumpled_paper",
+      "name": "Скомканная бумага",
+      "category": "trash",
+      "sprite": "sprites/items/crumpled_paper.png",
+      "size": [
+        12,
+        12
+      ],
+      "physics": {
+        "restitution": 0.18,
+        "friction": 640,
+        "mass": 0.2
+      },
+      "giveable": false,
+      "trashable": true,
+      "tags": [
+        "paper"
+      ]
+    }
+  ]
+}

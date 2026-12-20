@@ -1,0 +1,23 @@
+[package]
+name = "desktop-kents-platform"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "OS integration: transparent overlay adapters (Windows, Linux/X11/Wayland, macOS), monitors, cursor, autostart, tray."
+
+[dependencies]
+desktop-kents-core.workspace = true
+winit.workspace = true
+raw-window-handle.workspace = true
+tray-icon.workspace = true
+muda.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+image.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
